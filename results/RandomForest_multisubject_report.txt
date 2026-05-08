@@ -1,0 +1,16 @@
+SUBJECT-INDEPENDENT EVALUATION
+
+Train subjects: ['SC4001', 'SC4022', 'SC4031', 'SC4032', 'SC4061', 'SC4062', 'SC4091']
+Test subjects: ['SC4011', 'SC4041', 'SC4071']
+
+              precision    recall  f1-score   support
+
+        Wake       0.82      0.91      0.86       481
+          N1       0.52      0.38      0.44       364
+          N2       0.89      0.89      0.89      1585
+          N3       0.94      0.71      0.81       320
+         REM       0.66      0.80      0.72       564
+
+    accuracy                           0.80      3314
+   macro avg       0.76      0.74      0.74      3314
+weighted avg       0.80      0.80      0.80      3314

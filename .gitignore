@@ -1,0 +1,32 @@
+# Raw dataset files
+data/raw/
+*.edf
+
+# Generated feature/data files
+results/*.csv
+data/processed/
+*.npy
+*.npz
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
