@@ -1,4 +1,4 @@
-\# Sleep-EDF EEG Sleep Stage Classification
+# Sleep-EDF EEG Sleep Stage Classification
 
 
 
@@ -6,7 +6,7 @@ This project implements a machine-learning pipeline for automatic sleep-stage cl
 
 
 
-\## Dataset
+## Dataset
 
 
 
@@ -18,7 +18,7 @@ Raw EDF files are not included in this repository. Users should download the dat
 
 
 
-\## Pipeline
+## Pipeline
 
 
 
@@ -26,21 +26,21 @@ The pipeline includes:
 
 
 
-1\. EDF loading
+1. EDF loading
 
-2\. Hypnogram parsing
+2. Hypnogram parsing
 
-3\. 30-second epoch creation
+3. 30-second epoch creation
 
-4\. Spectral EEG feature extraction
+4. Spectral EEG feature extraction
 
-5\. Subject-independent model evaluation
+5. Subject-independent model evaluation
 
-6\. Random Forest feature-importance analysis
+6. Random Forest feature-importance analysis
 
 
 
-\## Current Results
+## Current Results
 
 
 
@@ -48,21 +48,21 @@ Using 10 Sleep-EDF recordings:
 
 
 
-\- Total EEG epochs: 10,018
+- Total EEG epochs: 10,018
 
-\- Classes: Wake, N1, N2, N3, REM
+- Classes: Wake, N1, N2, N3, REM
 
-\- Best model: Random Forest
+- Best model: Random Forest
 
-\- Subject-independent accuracy: 0.80
+- Subject-independent accuracy: 0.80
 
-\- Macro-F1: 0.74
+- Macro-F1: 0.74
 
-\- Weighted-F1: 0.80
+- Weighted-F1: 0.80
 
 
 
-\## Notes
+## Notes
 
 
 
@@ -70,13 +70,13 @@ This is a preliminary research prototype. Future work includes more subjects, ar
 
 
 
-\## References
+## References
 
 
 
-\[1] B. Kemp, A. H. Zwinderman, B. Tuk, H. A. C. Kamphuisen, and J. J. L. Oberyé, “Analysis of a sleep-dependent neuronal feedback loop: The slow-wave microcontinuity of the EEG,” IEEE Transactions on Biomedical Engineering, vol. 47, no. 9, pp. 1185–1194, 2000.
+[1] B. Kemp, A. H. Zwinderman, B. Tuk, H. A. C. Kamphuisen, and J. J. L. Oberyé, “Analysis of a sleep-dependent neuronal feedback loop: The slow-wave microcontinuity of the EEG,” IEEE Transactions on Biomedical Engineering, vol. 47, no. 9, pp. 1185–1194, 2000.
 
 
 
-\[2] A. L. Goldberger et al., “PhysioBank, PhysioToolkit, and PhysioNet: Components of a new research resource for complex physiologic signals,” Circulation, vol. 101, no. 23, pp. e215–e220, 2000.
+[2] A. L. Goldberger et al., “PhysioBank, PhysioToolkit, and PhysioNet: Components of a new research resource for complex physiologic signals,” Circulation, vol. 101, no. 23, pp. e215–e220, 2000.
 
